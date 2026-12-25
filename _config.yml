@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Nirajan Koirala"
 title_separator          : "-"
 name                     : &name "Nirajan Koirala"
-description              : &description "Graduate student at the University of Notre Dame"
+description              : &description "Cryptography Research Scientist at LG Electronics North America"
 url                      : "https://n7koirala.com" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "n7koirala.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Nirajan Koirala"
   avatar           : "koirala_linkedin.png"
-  bio              : "Graduate student at the University of Notre Dame"
+  bio              : "Cryptography Research Scientist at LG Electronics North America"
   location         : "Notre Dame, IN"
   employer         :
   pubmed           :
