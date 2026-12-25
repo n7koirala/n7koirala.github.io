@@ -8,6 +8,8 @@ redirect_from:
   - /about.html
 ---
 
+- I am a Cryptography Research Scientist at LG Electronics North America.
+
 - I am a Ph.D. student at the [University of Notre Dame](https://www.nd.edu/), where I am fortunate to be advised by Prof. [Taeho Jung](https://sites.nd.edu/taeho-jung/).
 
 - At Notre Dame, I'm in [Data Security and Privacy Lab (DSP-Lab)](https://sites.nd.edu/dsp-lab/) where we aim to explore and resolve security and privacy issues currently existing in the world of data by performing interdisciplinary research in security, privacy, and big data.
